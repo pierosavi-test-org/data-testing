@@ -1,6 +1,7 @@
 {
-  "value": "Hue Bridge (BSB003)",
+  "value": "Hue Bridge Pro (BSB003) e2e test",
   "source": {
-    "kind": "ha-telemetry"
+    "kind": "community",
+    "url": "https://www.philips-hue.com/en-us/p/hue-bridge-pro/046677614143"
   }
 }
