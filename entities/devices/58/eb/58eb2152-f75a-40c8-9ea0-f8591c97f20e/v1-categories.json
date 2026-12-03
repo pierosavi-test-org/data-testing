@@ -1,9 +1,10 @@
 {
   "links": [
-    "entity:category:entertainment",
-    "entity:category:speaker"
+    "entity:category:speaker",
+    "entity:category:entertainment"
   ],
   "source": {
-    "kind": "inferred"
+    "kind": "community",
+    "url": "https://store.google.com/product/chromecast"
   }
 }
