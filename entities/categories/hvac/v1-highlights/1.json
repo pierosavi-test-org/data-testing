@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-hvac-modes",
+  "source": {
+    "kind": "community"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-source-select",
+  "source": {
+    "kind": "community"
+  }
+}

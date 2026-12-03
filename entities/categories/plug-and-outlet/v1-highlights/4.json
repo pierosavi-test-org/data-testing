@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-power-on-behavior",
+  "source": {
+    "kind": "community"
+  }
+}

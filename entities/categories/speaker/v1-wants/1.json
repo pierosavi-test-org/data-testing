@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-volume-control",
+  "source": {
+    "kind": "community"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "value": [
+    "bluetooth",
+    "matter-over-wifi",
+    "bluetooth-le"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

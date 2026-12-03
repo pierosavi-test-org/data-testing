@@ -1,0 +1,10 @@
+{
+  "value": [
+    "matter-over-wifi",
+    "matter-over-ethernet"
+  ],
+  "source": {
+    "kind": "database",
+    "value": "csa"
+  }
+}

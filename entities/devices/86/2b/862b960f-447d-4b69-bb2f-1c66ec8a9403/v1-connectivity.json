@@ -1,0 +1,9 @@
+{
+  "value": [
+    "zigbee",
+    "matter-over-ethernet"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

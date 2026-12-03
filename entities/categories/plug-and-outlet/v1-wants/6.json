@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-standby-power",
+  "source": {
+    "kind": "community"
+  }
+}

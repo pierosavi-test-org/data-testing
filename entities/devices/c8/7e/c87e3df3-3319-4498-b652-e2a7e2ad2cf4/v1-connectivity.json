@@ -1,0 +1,8 @@
+{
+  "value": [
+    "modbus"
+  ],
+  "source": {
+    "kind": "inferred"
+  }
+}

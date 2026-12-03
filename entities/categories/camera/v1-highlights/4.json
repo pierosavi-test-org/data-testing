@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-pan-tilt",
+  "source": {
+    "kind": "community"
+  }
+}

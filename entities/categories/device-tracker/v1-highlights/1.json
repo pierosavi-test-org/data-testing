@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-power-source",
+  "source": {
+    "kind": "community"
+  }
+}

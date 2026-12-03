@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-illuminance-max",
+  "source": {
+    "kind": "community"
+  }
+}

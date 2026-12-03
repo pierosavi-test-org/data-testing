@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-fan-speed-levels",
+  "source": {
+    "kind": "community"
+  }
+}

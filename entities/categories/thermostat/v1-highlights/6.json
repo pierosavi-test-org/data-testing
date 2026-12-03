@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-external-sensor-input",
+  "source": {
+    "kind": "community"
+  }
+}

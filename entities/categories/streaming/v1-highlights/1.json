@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-playback-control",
+  "source": {
+    "kind": "community"
+  }
+}

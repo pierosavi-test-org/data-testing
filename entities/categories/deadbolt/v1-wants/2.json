@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-credential-pin",
+  "source": {
+    "kind": "community"
+  }
+}

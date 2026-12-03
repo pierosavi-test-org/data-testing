@@ -1,0 +1,10 @@
+{
+  "value": [
+    "matter-over-wifi",
+    "bluetooth-le"
+  ],
+  "source": {
+    "kind": "database",
+    "value": "csa"
+  }
+}

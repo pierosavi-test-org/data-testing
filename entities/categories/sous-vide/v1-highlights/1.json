@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-setpoint-range",
+  "source": {
+    "kind": "community"
+  }
+}

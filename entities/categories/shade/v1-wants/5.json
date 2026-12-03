@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-battery-type",
+  "source": {
+    "kind": "community"
+  }
+}

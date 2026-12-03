@@ -1,0 +1,6 @@
+{
+  "link": "trait:device:v1-door-position-sensor",
+  "source": {
+    "kind": "community"
+  }
+}

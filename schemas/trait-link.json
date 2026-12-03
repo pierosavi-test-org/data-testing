@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "trait-link.json",
+  "title": "trait link",
+  "description": "contents of `<entity>/<trait>.json(c)` of traits linking an entity or trait, or `<entity>/<trait>/<n>.json(c)` of traits linking multiple in order (`1`, `2`, …), i.e. pickers of a resource living in the tree, see `trait-definition.json`",
+  "type": "object",
+  "required": ["link", "source"],
+  "properties": {
+    "link": {
+      "description": "`<scheme>:<kind>:<id>` of the linked entity or trait, scheme and kind as of the trait's `resource`, e.g. `entity:brand:<id>` of `entity-brand`, `trait:device:<id>` of `trait-device`",
+      "type": "string",
+      "pattern": "^(entity|trait):(brand|device|category):.+$"
+    },
+    "source": { "$ref": "trait-value.json#/$defs/source" }
+  },
+  "additionalProperties": false
+}
