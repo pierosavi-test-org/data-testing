@@ -1,8 +1,9 @@
 {
   "links": [
+    "entity:category:smart-home-hub",
     "entity:category:lighting"
   ],
   "source": {
-    "kind": "inferred"
+    "kind": "community"
   }
 }
