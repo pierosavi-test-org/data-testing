@@ -1,8 +1,10 @@
 {
   "links": [
-    "entity:category:lighting"
+    "entity:category:device-tracker",
+    "entity:category:lighting",
+    "entity:category:entertainment"
   ],
   "source": {
-    "kind": "inferred"
+    "kind": "community"
   }
 }
