@@ -1,6 +1,6 @@
 {
-  "value": "Chromecast",
+  "value": "Chromecast (E2E test)",
   "source": {
-    "kind": "ha-telemetry"
+    "kind": "community"
   }
 }
