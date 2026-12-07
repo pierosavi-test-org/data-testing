@@ -1,6 +1,6 @@
 {
-  "value": "Chromecast",
+  "value": "Chromecast Updated",
   "source": {
-    "kind": "ha-telemetry"
+    "kind": "community"
   }
 }
