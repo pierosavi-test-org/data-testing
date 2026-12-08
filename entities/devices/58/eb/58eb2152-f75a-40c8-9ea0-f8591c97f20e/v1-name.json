@@ -1,6 +1,7 @@
 {
-  "value": "Chromecast",
+  "value": "Chromecast (3rd generation)",
   "source": {
-    "kind": "ha-telemetry"
+    "kind": "community",
+    "url": "https://store.google.com/product/chromecast"
   }
 }
