@@ -1,9 +1,10 @@
 {
   "links": [
     "entity:category:entertainment",
-    "entity:category:speaker"
+    "entity:category:speaker",
+    "entity:category:smart-home-hub"
   ],
   "source": {
-    "kind": "inferred"
+    "kind": "community"
   }
 }
