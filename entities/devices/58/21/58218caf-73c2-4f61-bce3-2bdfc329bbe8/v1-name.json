@@ -1,6 +1,6 @@
 {
-  "value": "Hue Bridge (BSB003)",
+  "value": "Hue Bridge (BSB003) E2E retry test",
   "source": {
-    "kind": "ha-telemetry"
+    "kind": "community"
   }
 }
